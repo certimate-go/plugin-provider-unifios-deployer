@@ -1,0 +1,8 @@
+{
+  "plugin.unifios.displayName": "UniFi OS",
+  "plugin.unifios.description": "通过 UniFi OS 证书管理器上传并启用 TLS 证书。",
+  "plugin.unifios.access.serverUrl": "服务地址",
+  "plugin.unifios.access.username": "用户名",
+  "plugin.unifios.access.password": "密码",
+  "plugin.unifios.access.allowInsecureConnections": "跳过 TLS 证书校验"
+}

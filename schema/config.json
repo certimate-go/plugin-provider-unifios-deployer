@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "unifios",
+  "category": "deploy",
+  "schema": {
+    "columns": []
+  }
+}
