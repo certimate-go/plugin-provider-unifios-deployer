@@ -1,0 +1,8 @@
+{
+  "plugin.unifios.displayName": "UniFi OS",
+  "plugin.unifios.description": "Upload and activate a TLS certificate through the UniFi OS certificate manager.",
+  "plugin.unifios.access.serverUrl": "Server URL",
+  "plugin.unifios.access.username": "Username",
+  "plugin.unifios.access.password": "Password",
+  "plugin.unifios.access.allowInsecureConnections": "Skip TLS verification"
+}
