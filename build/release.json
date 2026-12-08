@@ -1,0 +1,66 @@
+{
+  "provider_type": "unifios",
+  "repository": "certimate-go/plugin-provider-unifios-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "490514ada14e8c3ace40fd898921de7b525b1b03",
+  "build_run_id": "48040136907",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5831022,
+      "sha256": "281fc05046fc2c0943c99f5fe6e78776fdcf63c38a8c8dd16a9d97ea60f2809b"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5497702,
+      "sha256": "bb6d2e36c7deaf2ade72bef1ff1d9316921e34a94f40f17c22129f56fc567474"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5798136,
+      "sha256": "067f2ef5c2e844903d73a64986292ca40e54f31ec4c699c45fbe6a22a3cda722"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5508763,
+      "sha256": "497c224e2b883fce5a63c8414db673b60b2487afd026e99891f5ba7d8a302caa"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5257350,
+      "sha256": "059141356b847cf741aa37c397abd97f720a43731f3dc97ef62ce25b6f4593bf"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5591814,
+      "sha256": "b0e51bb523076b4f967aaa42b1bb9137e6935b2d86acbffa4869832cd1b9d61a"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5939780,
+      "sha256": "abb0c26dd2ef7ba59433fa1b6c74ee883abe4b1057061600aa4a4cffd630f1e3"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5339450,
+      "sha256": "eac8a0507f8e35209c4398cb73db42bdfe1fd2db0d57575290dca78cadf6a60f"
+    }
+  ]
+}
